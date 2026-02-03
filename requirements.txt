@@ -1,0 +1,38 @@
+# VTuber AI Chatbot Dependencies
+# ================================
+# Install with: pip install -r requirements.txt
+
+# Core GUI Framework
+PyQt5>=5.15.0
+
+# Video Processing (headless version for better compatibility)
+opencv-python-headless>=4.5.0
+
+# NumPy (required by OpenCV)
+numpy>=1.21.0
+
+# =============================================================================
+# FUTURE DEPENDENCIES (Uncomment when implementing features)
+# =============================================================================
+
+# Text-to-Speech Options
+# pyttsx3>=2.90            # Offline TTS engine
+# edge-tts>=6.1.0          # Microsoft Edge TTS (requires internet)
+# TTS>=0.11.0              # Coqui TTS (local neural TTS)
+
+# Audio Processing
+# sounddevice>=0.4.0       # Audio I/O for BlackHole routing
+# pyaudio>=0.2.11          # Alternative audio I/O
+# pydub>=0.25.0            # Audio manipulation
+
+# Local LLM Integration
+# llama-cpp-python>=0.2.0  # Llama.cpp Python bindings
+# transformers>=4.30.0     # Hugging Face transformers
+# torch>=2.0.0             # PyTorch (for ML models)
+
+# Speech Recognition (optional)
+# SpeechRecognition>=3.10.0
+# whisper>=1.0.0           # OpenAI Whisper for local transcription
+
+# VTube Studio API (for advanced control)
+# pyvts>=0.3.0             # VTube Studio Plugin API
